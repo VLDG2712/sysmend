@@ -1,0 +1,27 @@
+[package]
+name = "sysmend"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Scan, fix and undo system problems on Linux (Arch + COSMIC first, modular)"
+rust-version = "1.88"
+repository = "https://github.com/VLDG2712/sysmend"
+readme = "README.md"
+keywords = ["linux", "arch", "system", "tui", "maintenance"]
+categories = ["command-line-utilities", "os::linux-apis"]
+publish = false
+
+[dependencies]
+clap = { version = "4.6.9", features = ["derive"] }
+libc = "0.2.191"
+ratatui = "0.30.2"
+ron = "0.12.3"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+similar = "3.2.1"
+toml = "1.2.2"
+
+[profile.release]
+lto = "thin"
+strip = true
+codegen-units = 4

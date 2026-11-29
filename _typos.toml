@@ -1,0 +1,8 @@
+# typos (https://github.com/crate-ci/typos) false positives
+[default.extend-words]
+fnd = "fnd"      # local variable: current finding
+thr = "thr"      # local variable: threshold
+wrapp = "wrapp"  # ".Hyprland-wrapp": process name truncated to 15 chars
+
+[files]
+extend-exclude = ["LICENSE", "Cargo.lock", "target/"]
